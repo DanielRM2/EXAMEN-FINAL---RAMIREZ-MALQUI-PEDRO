@@ -1,0 +1,10 @@
+Justificación pregunta 3: 
+Para asegurar la compatibilidad de animaciones (@keyframes y transition) en navegadores modernos,
+los estándares actuales son ampliamente soportados. Sin embargo, para versiones antiguas o
+motores específicos, se pueden añadir prefijos de vendedor como -webkit- (Chrome/Safari), 
+-moz- (Firefox) o -o- (Opera) mediante herramientas de post-procesamiento como Autoprefixer.
+
+Justificación pregunta 4: 
+Tailwind CSS es una excelente elección para este proyecto porque permite un desarrollo 
+rápido mediante clases utilitarias, asegura consistencia en el diseño (espaciado, colores, tipografía) 
+sin escribir CSS personalizado, y facilita la creación de diseños responsivosdirectamente en el HTML.
